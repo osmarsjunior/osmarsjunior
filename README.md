@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Osmar 👋
 
-<!--
-**osmarsjunior/osmarsjunior** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering student and developer. I've been programming since 2014 and
+enjoy building end-to-end solutions, from microcontrollers to servers.
 
-Here are some ideas to get you started:
+### 🔭 Currently
+Web scraping and data collection with Python, Pydoll, Django and Docker, handling
+complex, dynamic websites, including CAPTCHA and browser fingerprinting challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured project
+**proton-gui** (2022): a library I developed as an alternative to PyQt5, to speed up
+building graphical interfaces for my automation tools.
+
+### 🛠️ Tech stack
+- **Languages:** Python, PHP, Java, C
+- **Web & data:** Django, APIs, MySQL, Selenium, Pydoll
+- **Infrastructure:** Linux, Docker, Proxmox
+- **Networking:** DNS, routing, MikroTik, IPv4/IPv6, WireGuard, OpenVPN, email servers
+- **Mobile & embedded:** Android, Java ME, ADB, Arduino, PIC, ESP32
