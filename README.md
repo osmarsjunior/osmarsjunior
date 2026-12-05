@@ -8,7 +8,7 @@ Web scraping and data collection with Python, Pydoll, Django and Docker, handlin
 complex, dynamic websites, including CAPTCHA and browser fingerprinting challenges.
 
 ### 🚀 Featured project
-**proton-gui** (2022): a library I developed as an alternative to PyQt5, to speed up
+**[proton-gui](https://github.com/osmarsjunior/proton)** (2022): a library I developed as an alternative to PyQt5, to speed up
 building graphical interfaces for my automation tools.
 
 ### 🛠️ Tech stack
